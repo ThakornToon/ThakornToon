@@ -2,7 +2,7 @@
   
   # Hi there, I'm Thakorn Jaroenrat 👋
   
-  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E86DE&center=true&vCenter=true&width=500&lines=Computer+Engineering+%40+Chulalongkorn+Univ.;Aspiring+ML+%2F+Software+Engineer;200%2B+LeetCode+Walkthroughs+Creator;Passionate+about+Algorithms+%26+ML)](https://git.io/typing-svg)
+  [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=2E86DE&center=true&vCenter=true&width=500&lines=Computer+Engineering+%40+Chulalongkorn+Univ.;Aspiring+ML+%2F+Software+Engineer)](https://git.io/typing-svg)
 
   <p>
     <a href="https://linkedin.com/in/thakorn-jaroenrat" target="_blank">
@@ -22,8 +22,8 @@
 
 ### 📌 About Me
 
-- 🎓 **Education:** 2nd-year Computer Engineering student at **Chulalongkorn University** 
-- 🎥 **Content Creator:** Run an indie YouTube channel featuring **200+ LeetCode video walkthroughs**, university course lectures, and personal hobby videos — striving to present complex topics in the simplest and most accessible way
+- 🎓 **Education:** 2nd-year Computer Engineering student at **Chulalongkorn University**
+- 🎥 **Content Creator:** Run an indie YouTube channel featuring **200+ LeetCode video walkthroughs**, university course lectures, and personal hobby videos.
 - 🧠 **Interests:** Deep Learning, Machine Learning Algorithms, Object-Oriented Software Design, Game Mechanics & Reverse Engineering
 
 ---
@@ -51,8 +51,10 @@
 ### 📊 Most Used Languages
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThakornToon&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ThakornToon&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most Used Languages" />
 </div>
+
+*If you find an issue in one of my archived repositories or have a suggestion for improvement, please contact me on [LinkedIn](https://linkedin.com/in/thakorn-jaroenrat).*
 
 ---
 
