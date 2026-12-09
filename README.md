@@ -51,7 +51,7 @@
 ### 📊 Most Used Languages
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=ThakornToon&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most Used Languages" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ThakornToon&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Most Used Languages" />
 </div>
 
 *If you find an issue in one of my archived repositories or have a suggestion for improvement, please contact me on [LinkedIn](https://linkedin.com/in/thakorn-jaroenrat).*
